@@ -1,0 +1,81 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevAcademy | Comunidad de Asociados</title>
+    <link rel="stylesheet" href="{% static 'css/estilos.css'%}"/>
+    
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">dev_academy.</div>
+                <div class="nav-links">
+                    <a href="#">Asociados</a>
+                    <a href="#">Proyectos</a>
+                    <a href="#">Ingresar</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Presentación -->
+    <section class="hero">
+        <div class="container">
+            <h1>Comunidad de Usuarios</h1>
+            <p>Conecta con los estudiantes, graduados y profesionales asociados a nuestra academia de software.</p>
+            <a href="{%url 'usuarios:lista_usuarios'%}" class="btn">Mostrar Usuarios</a>
+        </div>
+    </section>
+
+    <!-- Lista de Usuarios -->
+    <section class="associates">
+        <div class="container">
+            <h2 class="section-title">Miembros Destacados</h2>
+            
+            <div class="grid">
+                <!-- Usuario 1 -->
+                <div class="card">
+                    <h3>Ana Martínez</h3>
+                    <div class="role">Frontend Developer</div>
+                    <p class="tech">React · TypeScript · Tailwind</p>
+                </div>
+
+                <!-- Usuario 2 -->
+                <div class="card">
+                    <h3>Carlos Espinal</h3>
+                    <div class="role">Backend Developer</div>
+                    <p class="tech">Node.js · Python · PostgreSQL</p>
+                </div>
+
+                <!-- Usuario 3 -->
+                <div class="card">
+                    <h3>Sofía Radet</h3>
+                    <div class="role">Fullstack Engineer</div>
+                    <p class="tech">Next.js · Go · Docker</p>
+                </div>
+
+                <!-- Usuario 4 -->
+                <div class="card">
+                    <h3>Mateo Gómez</h3>
+                    <div class="role">Mobile Developer</div>
+                    <p class="tech">Flutter · Dart · Firebase</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DevAcademy. Menos es más.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

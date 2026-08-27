@@ -1,0 +1,75 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevAcademy | Comunidad de Asociados</title>
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css'%}"/>
+    <link rel="stylesheet" href="{% static 'css/estilos.css'%}"/>
+    
+        
+</head>
+<body>
+
+    <!-- Navegación -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">dev_academy.</div>
+                <div class="nav-links">
+                    <a href="#">Asociados</a>
+                    <a href="#">Proyectos</a>
+                    <a href="#">Ingresar</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Presentación -->
+    <section class="hero">
+        <div class="container">
+            <h1>Lista de Usuarios</h1>
+            <h1>Comunidad de Usuarios</h1>
+            <p>Crear nuevos usuarios en la base de datos.</p>
+            <a href="{%url 'usuarios:crear_usuario'%}" class="btn">Crear Usuario</a>
+            <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Id</th>
+      <th scope="col">Foto</th>
+      <th scope="col">Nombre</th>
+      <th scope="col">Documento</th>
+      <th scope="col">Nacimiento</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    {%for usr in get_usuario%}    
+    <tr>
+      <th scope="row">{{usr.id}}</th>
+      <td><img src="{{ usr.foto.url }}" width="40" height="40" style="border-radius:50px"></td>
+      <td>{{usr.nombre}}</td>
+      <td>{{usr.documento}}</td>
+      <td>{{usr.fecha_nac}}</td>
+      <td><a type="submit"  class="btn btn-warning" href="{% url 'usuarios:editarusr' usr.id %}">Editar</a></td>            
+     <td><a type="submit"  class="btn btn-danger" href="{% url 'usuarios:eliminarusr' usr.id %}">Eliminar</a></td>
+    </tr>
+    {%endfor%}
+    
+  </tbody>
+</table>
+            
+        </div>
+    </section>
+
+    
+    <!-- Pie de página -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 DevAcademy. Menos es más.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
