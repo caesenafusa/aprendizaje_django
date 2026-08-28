@@ -21,10 +21,13 @@ from . import views #same in app
 from django.conf.urls.static import static
 from django.conf import settings
 
+app_name = 'learndjango'
+
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('',views.home,name='home'),
     path('creditos/',views.creditos,name='creditos'),
     path('usuarios/',include('usuarios.urls')),
     path('comercio/',include('comercio.urls')),
+    path('inventario/',include('inventario.urls')),
 ]+static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
