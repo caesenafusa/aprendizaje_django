@@ -30,4 +30,5 @@ urlpatterns = [
     path('usuarios/',include('usuarios.urls')),
     path('comercio/',include('comercio.urls')),
     path('inventario/',include('inventario.urls')),
+    path('gimnasio/',include('gimnasio.urls')),
 ]+static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
