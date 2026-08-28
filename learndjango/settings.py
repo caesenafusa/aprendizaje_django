@@ -33,6 +33,7 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'gimnasio.apps.GimnasioConfig',
     'usuarios.apps.UsuariosConfig',
     'django.contrib.admin',
     'django.contrib.auth',
@@ -41,7 +42,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'crispy_bootstrap5',
-    'crispy_forms',       
+    'crispy_forms',  
 ]
 
 CRISPY_ALLOWED_TEMPLATE_PACKS = "bootstrap5"
