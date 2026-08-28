@@ -45,3 +45,6 @@ def confirma_del_usuario(request, id_usuario):
     usr.delete()
     usuarios = Usuario.objects.all()
     return render(request, "usuarios/lista_usuarios.html", {"get_usuario": usuarios})
+
+def comercio():
+    pass
