@@ -7,3 +7,5 @@ def home(request):
 
 def creditos(request):
     return render('request','creditos.html')
+
+
