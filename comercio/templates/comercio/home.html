@@ -1,0 +1,98 @@
+{% load static %}
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>comercio</title>
+    
+
+    
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/bootstrap-icons.css' %}">
+
+  </head>
+  <body>
+    
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="{% url 'home' %}">HOME</a>
+      
+      
+        
+      
+    </div>
+  </nav>
+
+
+  
+  
+  <section class="bg-light text-center py-5">
+    <div class="container">
+      <img src="{% static 'images\sena.jpg' %}" class="rounded-circle mb-3 shadow" alt="Wilson Andres Garcia Useche" width="150" height="150">
+      <h1 class="fw-bold">Comercio</h1>
+      <p class="lead text-muted">Bienvenido a nuestra pagina de comercio </p>
+    </div>
+  </section>
+
+  
+<section class="container my-5">
+  <div class="row g-4 justify-content-center">
+
+    
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-header bg-primary text-white fw-bold d-flex align-items-center">
+          ventas con envio
+        </div>
+        <div class="card-body">
+          <p>se hacen ventas </p>
+          <button class="btn btn-primary"></button><a class="navbar-brand fw-bold" >ir a -></a>
+          
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-header bg-info text-dark fw-bold d-flex align-items-center">
+          ventas recogida en punto 
+        </div>
+        <div class="card-body">
+          <p>Compra y reclamas</p>
+          <button class="btn btn-primary"><a class="navbar-brand fw-bold"">ir a -></a></button>
+
+        </div>
+      </div>
+    </div>
+
+    
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0">
+        <div class="card-header bg-success text-white fw-bold d-flex align-items-center">
+          venta regalo
+        </div>
+        <div class="card-body">
+          <p>compra y otro reclama</p>
+          <button class="btn btn-primary"><a class="navbar-brand fw-bold" href="{}">ir a -></a></button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© 2026 Wilson Andres Garcia Useche</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

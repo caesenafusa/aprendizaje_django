@@ -25,5 +25,6 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('',views.home,name='home'),
     path('creditos/',views.creditos,name='creditos'),
-    path('usuarios/',include('usuarios.urls'))
+    path('usuarios/',include('usuarios.urls')),
+    path('comercio/',include('comercio.urls')),
 ]+static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
