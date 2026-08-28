@@ -4,6 +4,6 @@ from . import views
 app_name = 'inventario'
 
 urlpatterns = [
-    path('', views.home, name='inventario'),
+    path('', views.home, name='home'),
   
 ]
